@@ -1,0 +1,8 @@
+// Get the table number from the URL query string
+$table_number = isset($_GET['table_number']) ? $_GET['table_number'] : null;
+
+// If the table number is not provided, redirect the user or display an error
+if ($table_number === null) {
+    echo "Table number not specified.";
+    exit();
+}
